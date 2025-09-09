@@ -1,0 +1,16 @@
+class Product:
+        
+	def __init__(self, name, price):
+		self.name = name
+		self.__price = price
+    
+def get_price(self):
+    return self.__price
+
+def set_price(self, price):
+    self.__price = price
+
+
+p1 = Product("아이폰", 100000)
+#p1.get_price() = 50000    # 아이폰의 가격을 50000원으로 변경
+p1.set__price(50000)
